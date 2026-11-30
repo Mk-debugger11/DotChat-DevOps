@@ -32,10 +32,10 @@ grafana:
     ingressClassName: traefik
     annotations:
       cert-manager.io/cluster-issuer: letsencrypt-prod
-    hosts: [grafana.13-232-16-107.sslip.io]
+    hosts: [grafana.43-205-52-54.sslip.io]
     tls:
       - secretName: grafana-tls
-        hosts: [grafana.13-232-16-107.sslip.io]
+        hosts: [grafana.43-205-52-54.sslip.io]
   sidecar:
     dashboards:
       enabled: true

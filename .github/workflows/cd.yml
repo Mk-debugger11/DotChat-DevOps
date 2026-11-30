@@ -13,7 +13,7 @@ concurrency:
 
 env:
   REGISTRY: ghcr.io/mk-debugger11
-  APP_DOMAIN: 13-232-16-107.sslip.io
+  APP_DOMAIN: 43-205-52-54.sslip.io
 
 jobs:
   ci:

@@ -7,9 +7,9 @@ security gates, zero-downtime rolling updates, automatic rollback, autoscaling a
 
 | | URL |
 |---|---|
-| App | https://dotchat.13-232-16-107.sslip.io |
-| API health | https://api.13-232-16-107.sslip.io/health |
-| Grafana | https://grafana.13-232-16-107.sslip.io (dashboard: *DotChat — Production Overview*) |
+| App | https://dotchat.43-205-52-54.sslip.io |
+| API health | https://api.43-205-52-54.sslip.io/health |
+| Grafana | https://grafana.43-205-52-54.sslip.io (dashboard: *DotChat — Production Overview*) |
 
 ## Architecture
 
@@ -69,7 +69,7 @@ security gates, zero-downtime rolling updates, automatic rollback, autoscaling a
 ## Demo runbook
 
 ```bash
-ssh -i ~/.ssh/dotchat-k3s ubuntu@13.232.16.107
+ssh -i ~/.ssh/dotchat-k3s ubuntu@43.205.52.54
 cd ~/deploy
 
 bash scripts/demo.sh status     # deployments, pods, ingress, HPA
